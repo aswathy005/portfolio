@@ -1,0 +1,77 @@
+nav {
+    display: flex;
+    align-items: center;
+    height: 80px;
+    width: 100%;
+    justify-content: space-between;
+    padding: 40px;
+    position: fixed;
+    top: 0;
+   background-color: rgb(17, 20, 23);
+    z-index: 20;
+}
+
+.active{
+    color: rgb(107, 211, 211);
+    border-bottom: 2px solid white;
+}
+nav ul a{
+    cursor: pointer;
+}
+nav ul a:hover{
+color: rgb(107, 211, 211);
+    border-bottom: 2px solid white;
+}
+nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: 20px;
+    color: white;
+    font-size: 20px;
+
+
+}
+
+nav h1 {
+    font-size: 30px;
+    background: linear-gradient(to right, rgb(66, 180, 205), white);
+    background-clip: text;
+    color: transparent;
+}
+/* .hamburger{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    display: none;
+  
+}
+.ham{
+    width: 40px;
+    height:2px;
+    background-color: aliceblue;
+}
+.mobilemenu{
+    position: absolute;
+    top: 80px;
+    width: 100%;
+    height: 100vh;
+    background-color: aliceblue;
+right: 0;
+transform: translate(100%);
+flex-direction: column;
+
+}
+.activemobile{
+    transform: translateX(100%);
+   
+} */
+
+@media (max-width:75px) {
+    nav ul{
+        display: none;
+    }
+}

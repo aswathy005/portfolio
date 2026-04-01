@@ -133,7 +133,15 @@ function About() {
         <Card title="MERN STACK WEB DEVELOPER" image={Mern} />
         <Card title="DSA" image={DSA} />
       </div>
+
+      <div className="details">
+
+      </div>
+
+
     </div>
+
+
   );
 }
 

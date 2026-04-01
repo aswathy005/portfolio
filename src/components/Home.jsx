@@ -1,6 +1,6 @@
 import React from 'react'
 import "./Home.css"
-import Avatars from "../components/Avatars.png"
+// import Avatars from "../components/Avatars.png"
 import Typewriter from "typewriter-effect";
 
 function Home() {
@@ -22,10 +22,10 @@ function Home() {
           <button>HIRE ME</button>
         </div>
       </div>
-      <div className="righthome">
+      {/* <div className="righthome">
         <img src={Avatars} alt=""  />
 
-      </div>
+      </div> */}
     </div>
   )
 }

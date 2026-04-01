@@ -19,12 +19,15 @@
   height: 300px;
 
    display: flex;
+   flex-direction: row-reverse;
     align-items: center;
     justify-content: center;
     gap: 20px;
     overflow-x: scroll;
     overflow-y: hidden;
 scrollbar-width: none;
+
+
  }
  #projects h1{
   text-align: center;
@@ -32,4 +35,25 @@ scrollbar-width: none;
   background: linear-gradient(to right, rgb(203, 53, 108), white);
     background-clip: text;
     color: transparent;
+ }
+
+
+
+#card h1{
+      background: linear-gradient(to right, rgb(98, 193, 217), white);
+   background-clip: text;
+   color: transparent;
+}
+
+ 
+
+ @media (max-width:750px) {
+  #Projects{
+    flex-direction: column;
+  }
+  .slider{
+    width: 100%;
+    flex-direction: column;
+  }
+  
  }
